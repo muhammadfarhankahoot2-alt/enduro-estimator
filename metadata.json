@@ -1,0 +1,6 @@
+{
+  "name": "Enduro Estimator",
+  "description": "Bilingual Urdu/English contractor cost estimator for ceiling, polish, wall, PVC panel, and electric work with multi-room quotes, WhatsApp sharing, PDF printing, and a hidden admin rate panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
